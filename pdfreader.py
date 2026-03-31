@@ -5,7 +5,8 @@ from pathlib import Path
 import time
 from google import genai 
 
-CHAVE_API = "CHAVE_API" 
+#Coloque sua chave Api do gemini aqui
+CHAVE_API = "SUA_API_KEY_AQUI" 
 cliente = genai.Client(api_key=CHAVE_API)
 
 def analisar_com_ia(texto, nome_arquivo):
